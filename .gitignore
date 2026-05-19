@@ -1,0 +1,34 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Training data and generated artifacts
+BR35h/
+Export/
+model_pth/
+pred/
+runs/
+
+# Model checkpoints and exported model binaries
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Keep report text logs, but ignore checkpoint folders under reports
+report/**/ckpt/
